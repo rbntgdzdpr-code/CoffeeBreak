@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Break — Support</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1d1d1f; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    h3 { font-size: 1rem; margin-top: 1rem; color: #333; }
+    p, li { font-size: 0.95rem; }
+    a { color: #0066cc; }
+    .updated { color: #6e6e73; font-size: 0.85rem; }
+    nav { margin-bottom: 1.5rem; font-size: 0.9rem; }
+    .contact-box { background: #f5f5f7; border: 1px solid #d2d2d7; border-radius: 10px; padding: 1rem 1.25rem; margin: 1rem 0; }
+    .contact-box a.button { display: inline-block; margin-top: 0.5rem; padding: 0.5rem 1rem; background: #0066cc; color: #fff !important; text-decoration: none; border-radius: 8px; font-weight: 600; }
+    .contact-box a.button:hover { background: #0055aa; }
+    .success { background: #e8f5e9; border: 1px solid #a5d6a7; border-radius: 10px; padding: 1rem; margin: 1rem 0; color: #1b5e20; }
+    code { background: #eee; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+    label { display: block; font-weight: 600; margin-top: 0.75rem; font-size: 0.9rem; }
+    input[type="text"], input[type="email"], textarea, select {
+      width: 100%; max-width: 100%; box-sizing: border-box;
+      margin-top: 0.25rem; padding: 0.5rem 0.65rem;
+      border: 1px solid #c7c7cc; border-radius: 8px; font: inherit;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    button[type="submit"] {
+      margin-top: 1rem; padding: 0.55rem 1.25rem;
+      background: #0066cc; color: #fff; border: none; border-radius: 8px;
+      font: inherit; font-weight: 600; cursor: pointer;
+    }
+    button[type="submit"]:hover { background: #0055aa; }
+    .hp { position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden; }
+  </style>
+</head>
+<body>
+  <nav><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></nav>
+
+  <h1>Coffee Break — Support</h1>
+  <p class="updated">Last updated: July 17, 2026</p>
+
+  <p>Coffee Break is a menu bar utility for macOS that keeps your computer awake for a set duration. Use this page to find answers or contact the developer.</p>
+
+  <div id="sent-banner" class="success" hidden>
+    <strong>Message sent.</strong> Thank you — we received your support request and will reply to the email address you provided within 2–3 business days.
+  </div>
+
+  <h2>Ask a question or request support</h2>
+  <p>We are happy to help with setup, bugs, feature questions, and feedback. Choose one of the options below:</p>
+
+  <div class="contact-box">
+    <h3>Option 1 — Email support</h3>
+    <p>Send us a message using the form below. We will reply to the email address you enter. Our support inbox address is not shown on this page.</p>
+    <form id="support-form" method="POST">
+      <input type="hidden" name="_subject" value="Coffee Break — Support request">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name" required maxlength="120" autocomplete="name">
+
+      <label for="email">Your email <span style="font-weight:400">(so we can reply)</span></label>
+      <input type="email" id="email" name="email" required maxlength="120" autocomplete="email">
+
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic" required>
+        <option value="General question">General question</option>
+        <option value="Bug report">Bug report</option>
+        <option value="Feature request">Feature request</option>
+        <option value="App Store / billing">App Store / billing</option>
+      </select>
+
+      <label for="macos">macOS version <span style="font-weight:400">(optional)</span></label>
+      <input type="text" id="macos" name="macos_version" placeholder="e.g. macOS 14 Sonoma" maxlength="80">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required maxlength="4000" placeholder="Describe your question or issue. Include Coffee Break version if you know it (shown in the menu bar popover footer)."></textarea>
+
+      <button type="submit">Send message</button>
+    </form>
+    <p style="font-size:0.85rem;color:#6e6e73;margin-top:0.75rem;">Messages are delivered securely to the developer. See our <a href="privacy.html">Privacy Policy</a> for how contact form data is handled.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Option 2 — GitHub</h3>
+    <p>Submit a public bug report or feature request. You need a free GitHub account.</p>
+    <p><a class="button" href="https://github.com/rbntgdzdpr-code/CoffeeBreak/issues/new">Open a support issue on GitHub</a></p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Option 3 — Mac App Store</h3>
+    <p>If you downloaded Coffee Break from the App Store:</p>
+    <ol>
+      <li>Open the <strong>App Store</strong> on your Mac.</li>
+      <li>Go to your account → <strong>Purchased</strong> (or search for Coffee Break).</li>
+      <li>Select Coffee Break → <strong>Support</strong> or <strong>Report a Problem</strong>.</li>
+    </ol>
+  </div>
+
+  <h2>What to include in your message</h2>
+  <ul>
+    <li>A short summary of your question or problem</li>
+    <li>Your <strong>macOS version</strong> — <strong>System Settings → General → About</strong></li>
+    <li>Your <strong>Coffee Break version</strong> (bottom of the menu bar popover)</li>
+    <li>Steps to reproduce the issue (for bugs)</li>
+  </ul>
+
+  <h2>Response time</h2>
+  <p>We aim to reply within <strong>2–3 business days</strong>.</p>
+
+  <h2>How to use the app</h2>
+  <ol>
+    <li>Click the <strong>coffee cup icon</strong> in the menu bar.</li>
+    <li>Set how long to stay awake (30 minutes to 5 hours).</li>
+    <li>Tap <strong>Keep Awake</strong>. The icon turns green and a countdown starts.</li>
+    <li>Tap <strong>Stop</strong> anytime to end the timer.</li>
+  </ol>
+
+  <h2>Frequently asked questions</h2>
+  <p><strong>The menu bar icon is missing.</strong> Command-drag the coffee cup left, or move built-in items to Control Center only.</p>
+  <p><strong>Does the app collect my data?</strong> The app itself does not use the network. Contact form submissions are sent only when you choose to email support. See our <a href="privacy.html">Privacy Policy</a>.</p>
+  <p><strong>Which macOS versions are supported?</strong> macOS 13 (Ventura) or later.</p>
+  <p><strong>Reset the first-launch guide:</strong> <code>defaults delete com.KMZapplication.coffebreak</code> then reopen the app.</p>
+
+  <h2>App information</h2>
+  <ul>
+    <li>Developer: Michael Zilberstein</li>
+    <li>App: Coffee Break (menu bar utility)</li>
+    <li>Bundle ID: com.KMZapplication.coffebreak</li>
+  </ul>
+
+  <script>
+    (function () {
+      var u = ['m', '.', 'zilberstein', '@', 'gmail', '.', 'com'].join('');
+      var form = document.getElementById('support-form');
+      var next = document.createElement('input');
+      next.type = 'hidden';
+      next.name = '_next';
+      next.value = window.location.href.split('?')[0] + '?sent=1';
+      form.appendChild(next);
+      form.action = 'https://formsubmit.co/' + encodeURIComponent(u);
+
+      if (new URLSearchParams(window.location.search).get('sent') === '1') {
+        document.getElementById('sent-banner').hidden = false;
+        window.scrollTo(0, 0);
+      }
+    })();
+  </script>
+</body>
+</html>
